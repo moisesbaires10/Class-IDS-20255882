@@ -1,0 +1,56 @@
+SECCIÓN 1: Variables, comentarios y print()
+•	Crea una variable llamada nombre y asígnale tu propio nombre. Muestra su valor usando print().
+•	Crea tres variables: edad, ciudad y profesion, asígnales valores y muestra un mensaje combinándolos en una sola línea. 
+•	Escribe un comentario que explique para qué sirve una variable en un programa.
+•	Crea una variable mensaje que contenga el texto 'Bienvenido al curso de Python' y muéstralo.
+•	Crea una variable anio_actual con el valor 2025 y una variable anio_nacimiento. Calcula y muestra tu edad restando ambos valores.
+•	Declara una variable llamada pi con el valor 3.14159265359. Muestra un mensaje que diga “El valor aproximado de pi es 3.1416”.
+•	Explica mediante un comentario qué diferencia hay entre una variable de tipo entero y una de tipo cadena.
+
+
+SECCIÓN 2: input() y conversión de tipos (casting)
+•	Pide al usuario su nombre usando input() y muéstrale un saludo personalizado.
+•	Pide al usuario su edad y muestra un mensaje con el doble de esa edad. 
+•	Pide dos números enteros al usuario, súmalos y muestra el resultado.
+•	Pide al usuario un número decimal y muestra su mitad.
+•	Pide al usuario su año de nacimiento y calcula su edad (usando 2025 como año actual).
+•	Pide al usuario el precio de un producto y el número de unidades. Muestra el total a pagar.
+•	Pide al usuario un número entero y muestra el cuadrado de ese número.
+•	Pide al usuario dos números y muestra su promedio.
+•	Pide al usuario su nombre completo y su edad, y muestra un mensaje con formato f-string como: Hola, Juan Pérez. Tienes 20 años.
+
+
+SECCIÓN 3: Operadores matemáticos y lógicos
+•	Crea tres variables: a = 10, b = 3, c = 5. Calcula y muestra: la suma de a y b, el resultado de a dividido entre b, el residuo de dividir a entre c.
+•	Crea una variable numero con valor 7 y muestra True si es mayor que 5, False en caso contrario.
+•	Crea dos variables x = 10, y = 10. Usa los operadores is e is not para verificar si apuntan al mismo objeto en memoria.
+•	Pide un número al usuario y muestra True si es par, False si es impar (usa el operador %).
+•	Crea una variable booleana registrado = True. Usa operadores lógicos (and, or, not) para mostrar combinaciones posibles.
+•	Pide al usuario dos números y muestra si el primero es mayor o igual que el segundo.
+•	Pide al usuario su edad y muestra si tiene edad suficiente para votar (mayor o igual que 18).
+•	Crea un ejemplo que combine operadores relacionales y lógicos, como: edad = 22; estudiante = True; print(edad >= 18 and estudiante).
+
+
+SECCIÓN 4: f-strings y formato de salida
+•	Crea tres variables (nombre, producto, precio) y muestra el mensaje: Hola Ana, el producto Laptop cuesta $1200.00 usando una f-string.
+•	Pide el nombre y el país de un usuario y muestra: Hola, Carlos de El Salvador, ¡bienvenido!.
+•	Crea un mini formulario que pida nombre, edad y ciudad, y luego muestre un resumen de la información en varias líneas usando f-strings.
+•	Muestra el área de un rectángulo con base y altura dadas por el usuario. El resultado debe aparecer con dos decimales.
+•	Muestra una tabla como esta: Producto: Pan, Precio: $1.50, Cantidad: 4, Total: $6.00 (Usa variables y f-strings).
+
+
+SECCIÓN 5: Subsetting y slices con []
+•	Crea una variable palabra = 'Python' y muestra: la primera letra, las tres primeras letras, las dos últimas letras.
+•	Crea una variable frase = 'Aprender Python es divertido' y muestra la palabra 'Python' usando slicing.
+•	Pide al usuario una palabra y muestra cuántas letras tiene.
+•	Pide al usuario una palabra y muestra su primera y última letra.
+•	Crea una variable codigo = 'ABC1234XYZ' y muestra solo la parte numérica usando slice.
+•	Crea una variable nombre = 'Juan Pérez' y muestra el apellido usando slice (es decir, utilizando []).
+
+
+SECCIÓN 6: Operadores de string y métodos
+•	Crea una variable frase = 'La programación es poderosa'. Muestra un mensaje si la palabra 'poderosa' está dentro de la frase. 
+•	Usa el operador not in para verificar si 'Java' no aparece en la frase anterior.
+•	Crea una variable palabra = 'hola' y muestra esa palabra repetida 5 veces usando *.
+•	Crea una variable texto = 'banana' y muestra cuántas veces aparece la letra 'a'.
+•	Crea una variable mensaje = 'El Salvador es un gran país' y muestra la posición donde aparece la palabra 'gran' usando .index().
