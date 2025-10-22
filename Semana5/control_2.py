@@ -1,0 +1,5 @@
+m = int(input())
+s = int(input())
+a = input()
+b = input()
+print(f"{a[::s]}_Alvin{b*m}")

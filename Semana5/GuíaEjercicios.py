@@ -33,9 +33,39 @@ print (f"el doble de tu edad es {edadUsuario*2}")
 numero1 = int(input("dime un numerito"))
 numero2 = int(input("ahora dime otro numerito"))
 suma = numero1 + numero2
-print (f"la suma de ambos numeros es {suma}")"""
+print (f"la suma de ambos numeros es {suma}")
 
 numeroDecimal = float(input("dime un numero decimal "))
 print(f"el numero que me diste, al dividirlo entre dos, da como resultado {numeroDecimal/2}")
 
-anioActual = int(input())
+#ya no quise seguir haciendo lo otro xd, me da weba 
+
+#Sección3
+a = 7
+print(a>5)
+
+x = 10
+y = 10
+
+print (x is not y)
+
+numero = int(input())
+print (numero % 2 == 0)
+
+a = int(input())
+b = int(input())
+print(f"¿El primero es mayor o igual que el segundo? {a>=b}")
+
+edad = int(input())
+if edad >=18:
+    print("Tienes edad suficiente para votar")
+else: 
+    print("Aun no puedes votar")
+    
+#Sección4
+producto = "Pan"
+precio = 1.50
+cantidad = 4
+total = precio * cantidad
+print ("PRODUCTO PRECIO CANTIDAD TOTAL")
+print (f"{producto}      {precio}    {cantidad}      {total}")"""
